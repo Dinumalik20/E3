@@ -1,0 +1,21 @@
+1. Create a custom marker called smoke and apply it to three test cases. Execute only smoke tests.
+2. Create two custom markers called sanity and regression. Execute only sanity tests.
+3. Create three markers: smoke, sanity, and regression. Execute smoke OR regression tests.
+4. Write test cases with both smoke and regression markers. Execute tests having both markers.
+5. Create a custom marker called slow. Execute all tests except slow tests.
+
+Intermediate level
+8. Create a test file containing 10 test cases. Mark 4 as smoke, 3 as sanity, and 3 as regression. Execute only smoke and sanity tests.
+9. Create a custom marker called critical. Apply it to test methods inside a class. Execute only critical test cases.
+10. Create custom markers for qa, uat, and prod. Execute only QA environment test cases.
+11. Create a custom marker called payment. Apply it to payment-related test cases across multiple modules. Execute only payment tests.
+12. Create two custom markers called positive and negative. Execute only negative test cases.
+13. Create a custom marker called database. Apply it to database test cases and execute all database tests except one particular test function.
+14. Create a custom marker called skip_execution. Apply it to selected test cases and exclude those tests during execution using the marker expression.
+Advanced level
+15. Create custom markers called smoke, regression, and sanity. A test case has both smoke and regression markers. Execute all smoke tests but exclude regression tests.
+16. Create a custom marker called browser_chrome and another called browser_firefox. Execute only Chrome browser test cases.
+17. Create a custom marker called priority_high and another called priority_low. Execute only high-priority tests.
+18. Create a custom marker called mobile and another called web. Execute mobile tests from the entire automation framework.
+19. Create custom markers for login, logout, dashboard, and payment. Execute login and dashboard tests together, excluding payment tests.
+'''+
